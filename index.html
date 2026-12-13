@@ -8,7 +8,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4c76a'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' font-family='serif' fill='%231a1105'%3E%E7%A5%9E%3C/text%3E%3C/svg%3E">
 <style>
 /* =========================================================
-   神人??· 辩论赛计??   ========================================================= */
+   神人杯 · 辩论赛计时
+   ========================================================= */
 
 :root {
   --bg: #04060c;
@@ -76,7 +77,7 @@ body::before {
     linear-gradient(180deg, rgba(4, 6, 12, 0.86) 0%, rgba(4, 6, 12, 0.32) 26%, rgba(4, 6, 12, 0.24) 62%, rgba(4, 6, 12, 0.72) 100%);
 }
 
-/* 赛�?主�?觉�?作为?�底�?底图，�??��??�色渐�?，�?证计?�数字�?终可�?*/
+/* 赛事主视觉：作为最底层底图，上面压暗色渐层，保证计时数字始终可读 */
 .bg-poster {
   position: fixed;
   inset: -2%;
@@ -317,7 +318,7 @@ button {
 }
 
 .step.is-done .step-no::before {
-  content: "??;
+  content: "✓";
   font-size: 11px;
 }
 
@@ -655,7 +656,7 @@ button {
   color: rgba(255, 90, 110, 0.85);
 }
 
-/* ?�环?��??��??��??��?立论 / 质询为�??�计?��? */
+/* 本环节不发言的一方（立论 / 质询为单方计时） */
 
 .side.is-idle {
   border-color: rgba(255, 255, 255, 0.05);
